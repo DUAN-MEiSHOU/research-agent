@@ -1,0 +1,38 @@
+{
+  "mode": "live-model",
+  "model_requested": "deepseek-chat",
+  "cases": [
+    {
+      "question": "RAG 检索中的切块大小和重叠有什么取舍？",
+      "status": "done",
+      "citations": 3,
+      "tool_calls": 13,
+      "model": [
+        "deepseek-chat"
+      ],
+      "trace": "D:\\Pro Study\\Agent Learning\\p1_research_agent\\runs\\live\\59ccc2f2cbd3.json"
+    },
+    {
+      "question": "MCP stdio transport 的主要约束是什么？",
+      "status": "done",
+      "citations": 7,
+      "tool_calls": 13,
+      "model": [
+        "deepseek-chat"
+      ],
+      "trace": "D:\\Pro Study\\Agent Learning\\p1_research_agent\\runs\\live\\029a3e3167dc.json"
+    },
+    {
+      "question": "MCP 授权流程有哪些安全注意事项？",
+      "status": "done",
+      "citations": 5,
+      "tool_calls": 17,
+      "model": [
+        "deepseek-chat"
+      ],
+      "trace": "D:\\Pro Study\\Agent Learning\\p1_research_agent\\runs\\live\\71ac9b41af23.json"
+    }
+  ],
+  "completion_rate": 1.0,
+  "citation_rate": 1.0
+}

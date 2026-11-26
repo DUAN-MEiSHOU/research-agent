@@ -1,0 +1,84 @@
+{
+  "suite": "p1_research_agent",
+  "description": "Cited research QA over 30 real open-source documents. Gold files are the documents that actually contain the answer; two deliberately hard multi-intent cases are included to expose failure modes.",
+  "thresholds": {
+    "recall_at5": 0.7,
+    "mrr": 0.65,
+    "groundedness": 0.35,
+    "completion_rate": 1.0,
+    "citation_rate": 0.8,
+    "step_budget_rate": 1.0
+  },
+  "cases": [
+    {
+      "id": "r01_mcp_authorization",
+      "payload": {"question": "MCP 的授权流程和安全注意事项是什么？"},
+      "expected": {"gold_files": ["basic-authorization-security-considerations", "basic-authorization-index"],
+                   "required_terms": ["authorization", "security"]},
+      "tags": ["cross-lingual", "mcp"]
+    },
+    {
+      "id": "r02_workflow_vs_agent",
+      "payload": {"question": "Workflow 和 Agent 的区别是什么，什么时候该用 workflow"},
+      "expected": {"gold_files": ["building-effective-agents"],
+                   "required_terms": ["workflow", "agent"]},
+      "tags": ["patterns"]
+    },
+    {
+      "id": "r03_skills_frontmatter",
+      "payload": {"question": "Agent Skills 的 SKILL.md 需要哪些 frontmatter 字段"},
+      "expected": {"gold_files": ["agent_skills_spec"],
+                   "required_terms": ["name", "description", "frontmatter"]},
+      "tags": ["skills"]
+    },
+    {
+      "id": "r04_stdio_transport",
+      "payload": {"question": "stdio transport 的工作原理与消息格式"},
+      "expected": {"gold_files": ["transports-stdio", "transports-index"],
+                   "required_terms": ["stdio", "transport"]},
+      "tags": ["mcp"]
+    },
+    {
+      "id": "r05_evaluator_optimizer",
+      "payload": {"question": "evaluator-optimizer 和 prompt chaining 模式分别适用什么场景"},
+      "expected": {"gold_files": ["building-effective-agents"],
+                   "required_terms": ["evaluator", "chaining"]},
+      "tags": ["patterns"]
+    },
+    {
+      "id": "r06_three_primitives_hard",
+      "payload": {"question": "MCP 工具 资源 提示 三种原语的区别"},
+      "expected": {"gold_files": ["basic-index", "architecture-index"],
+                   "required_terms": ["tools", "resources", "prompts"]},
+      "tags": ["hard", "multi-intent", "mcp"]
+    },
+    {
+      "id": "r07_hf_agent_steps",
+      "payload": {"question": "HuggingFace agents course 里 agent 的 steps 和 structure"},
+      "expected": {"gold_files": ["agent-steps-and-structure"],
+                   "required_terms": ["tools", "agent"]},
+      "tags": ["hf-course"]
+    },
+    {
+      "id": "r08_injection_least_privilege",
+      "payload": {"question": "如何防止提示注入并做最小权限控制"},
+      "expected": {"gold_files": ["security-considerations", "actions.mdx"],
+                   "required_terms": ["security", "permission"]},
+      "tags": ["safety", "cross-lingual"]
+    },
+    {
+      "id": "r09_changelog_hard",
+      "payload": {"question": "MCP 2026-07-28 版本有哪些变更"},
+      "expected": {"gold_files": ["changelog", "versioning"],
+                   "required_terms": ["changelog", "version"]},
+      "tags": ["hard", "mcp"]
+    },
+    {
+      "id": "r10_stopping_conditions",
+      "payload": {"question": "为什么要给 agent 设置停止条件和最大迭代次数"},
+      "expected": {"gold_files": ["building-effective-agents"],
+                   "required_terms": ["stopping", "iteration"]},
+      "tags": ["guardrails"]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "file": "mcp__docs-specification-2026-07-28-architecture-index.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/architecture/index.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-authorization-authorization-server-discovery.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/authorization/authorization-server-discovery.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-authorization-client-registration.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/authorization/client-registration.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-authorization-index.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/authorization/index.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-authorization-security-considerations.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/authorization/security-considerations.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-index.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/index.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-patterns-cancellation.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/patterns/cancellation.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-patterns-index.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/patterns/index.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-patterns-mrtr.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/patterns/mrtr.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-patterns-progress.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/patterns/progress.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-patterns-subscriptions.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/patterns/subscriptions.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-transports-index.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/transports/index.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-transports-stdio.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/transports/stdio.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-transports-streamable-http.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/transports/streamable-http.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-basic-versioning.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/basic/versioning.mdx"
+  },
+  {
+    "file": "mcp__docs-specification-2026-07-28-changelog.mdx",
+    "source": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/changelog.mdx"
+  },
+  {
+    "file": "anthropic__anthropic-building-effective-agents-en.md",
+    "source": "https://github.com/qfc-network/ai-infra/blob/main/anthropic/building-effective-agents/en.md"
+  },
+  {
+    "file": "anthropic__anthropic-building-effective-agents-zh.md",
+    "source": "https://github.com/qfc-network/ai-infra/blob/main/anthropic/building-effective-agents/zh.md"
+  },
+  {
+    "file": "skills__agent_skills_spec.md",
+    "source": "https://github.com/bernierllc/claude-skills/blob/main/agent_skills_spec.md"
+  },
+  {
+    "file": "skills__mcp-builder-SKILL.md",
+    "source": "https://github.com/bernierllc/claude-skills/blob/main/mcp-builder/SKILL.md"
+  },
+  {
+    "file": "hf-course__units-en-unit1-README.md",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/README.md"
+  },
+  {
+    "file": "hf-course__units-en-unit1-actions.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/actions.mdx"
+  },
+  {
+    "file": "hf-course__units-en-unit1-agent-steps-and-structure.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/agent-steps-and-structure.mdx"
+  },
+  {
+    "file": "hf-course__units-en-unit1-conclusion.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/conclusion.mdx"
+  },
+  {
+    "file": "hf-course__units-en-unit1-dummy-agent-library.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/dummy-agent-library.mdx"
+  },
+  {
+    "file": "hf-course__units-en-unit1-final-quiz.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/final-quiz.mdx"
+  },
+  {
+    "file": "hf-course__units-en-unit1-introduction.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/introduction.mdx"
+  },
+  {
+    "file": "hf-course__units-en-unit1-messages-and-special-tokens.mdx",
+    "source": "https://github.com/huggingface/agents-course/blob/main/units/en/unit1/messages-and-special-tokens.mdx"
+  },
+  {
+    "file": "deepagents__examples-text-to-sql-agent-README.md",
+    "source": "https://github.com/langchain-ai/deepagents/blob/main/examples/text-to-sql-agent/README.md"
+  },
+  {
+    "file": "deepagents__examples-text-to-sql-agent-AGENTS.md",
+    "source": "https://github.com/langchain-ai/deepagents/blob/main/examples/text-to-sql-agent/AGENTS.md"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "A_no_query_rewriting": {
+    "recall@5": 0.6,
+    "mrr": 0.6,
+    "evidence_term_coverage": 0.55,
+    "cases": 10
+  },
+  "B_shipped_rewriting_plus_idf_cap": {
+    "recall@5": 0.8,
+    "mrr": 0.8,
+    "evidence_term_coverage": 0.85,
+    "cases": 10
+  },
+  "C_no_idf_cap": {
+    "recall@5": 0.7,
+    "mrr": 0.7,
+    "evidence_term_coverage": 0.7,
+    "cases": 10
+  },
+  "delta_B_minus_A": {
+    "recall@5": 0.2,
+    "mrr": 0.2,
+    "evidence_term_coverage": 0.3
+  },
+  "delta_B_minus_C": {
+    "recall@5": 0.1,
+    "mrr": 0.1,
+    "evidence_term_coverage": 0.15
+  }
+}
